@@ -12,10 +12,10 @@
   status = 200
 
 [context.production]
-  environment = { VITE_API_URL = "https://loyalty-backend-production-8e32.up.railway.app/api", VITE_NODE_ENV = "production" }
+  environment = { VITE_API_URL = "https://loyalty-backend-production-f1d3.up.railway.app/api", VITE_NODE_ENV = "production" }
 
 [context.deploy-preview]
-  environment = { VITE_API_URL = "https://loyalty-backend-production-8e32.up.railway.app/api", VITE_NODE_ENV = "development" }
+  environment = { VITE_API_URL = "https://loyalty-backend-production-f1d3.up.railway.app/api", VITE_NODE_ENV = "development" }
 
 [context.branch-deploy]
-  environment = { VITE_API_URL = "https://loyalty-backend-production-8e32.up.railway.app/api", VITE_NODE_ENV = "development" }
+  environment = { VITE_API_URL = "https://loyalty-backend-production-f1d3.up.railway.app/api", VITE_NODE_ENV = "development" }
